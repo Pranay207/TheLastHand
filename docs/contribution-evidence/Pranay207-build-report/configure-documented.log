@@ -1,0 +1,45 @@
+-- Building for: Visual Studio 17 2022
+-- Selecting Windows SDK version 10.0.26100.0 to target Windows 10.0.26300.
+-- The CXX compiler identification is MSVC 19.44.35228.0
+-- Detecting CXX compiler ABI info
+-- Detecting CXX compiler ABI info - done
+-- Check for working CXX compiler: C:/Program Files (x86)/Microsoft Visual Studio/2022/BuildTools/VC/Tools/MSVC/14.44.35207/bin/Hostx64/x64/cl.exe - skipped
+-- Detecting CXX compile features
+-- Detecting CXX compile features - done
+-- raylib not found on system, fetching v5.5
+MSBuild version 17.14.40+3e7442088 for .NET Framework
+
+  1>Checking Build System
+  1>Creating directories for 'raylib-populate'
+  Performing download step (git clone) for 'raylib-populate'
+  Cloning into 'raylib-src'...
+CUSTOMBUILD : error : RPC failed; curl 56 Recv failure: Connection was reset [<checkout>\build\_deps\raylib-subbuild\raylib-populate.vcxproj]
+CUSTOMBUILD : error : 47798 bytes of body are still expected [<checkout>\build\_deps\raylib-subbuild\raylib-populate.vcxproj]
+  fetch-pack: unexpected disconnect while reading sideband packet
+  fatal: early EOF
+  fatal: fetch-pack: invalid index-pack output
+  Cloning into 'raylib-src'...
+  Had to git clone more than once: 2 times.
+  HEAD is now at c1ab645 Update HISTORY.md
+  Building Custom Rule <checkout>/build/_deps/raylib-subbuild/CMakeLists.txt
+  Performing update step for 'raylib-populate'
+  -- Already at requested tag: 5.5
+  No patch step for 'raylib-populate'
+  No configure step for 'raylib-populate'
+  No build step for 'raylib-populate'
+  No install step for 'raylib-populate'
+  No test step for 'raylib-populate'
+  Completed 'raylib-populate'
+C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\MSBuild\Microsoft\VC\v170\Microsoft.CppCommon.targets(254,5): error MSB8066: Custom build for '<checkout>\build\_deps\raylib-subbuild\CMakeFiles\454d9964aca1d518ed1181cd1108814d\raylib-populate-download.rule;<checkout>\build\_deps\raylib-subbuild\CMakeFiles\454d9964aca1d518ed1181cd1108814d\raylib-populate-update.rule;<checkout>\build\_deps\raylib-subbuild\CMakeFiles\454d9964aca1d518ed1181cd1108814d\raylib-populate-patch.rule;<checkout>\build\_deps\raylib-subbuild\CMakeFiles\454d9964aca1d518ed1181cd1108814d\raylib-populate-configure.rule;<checkout>\build\_deps\raylib-subbuild\CMakeFiles\454d9964aca1d518ed1181cd1108814d\raylib-populate-build.rule;<checkout>\build\_deps\raylib-subbuild\CMakeFiles\454d9964aca1d518ed1181cd1108814d\raylib-populate-install.rule;<checkout>\build\_deps\raylib-subbuild\CMakeFiles\454d9964aca1d518ed1181cd1108814d\raylib-populate-test.rule;<checkout>\build\_deps\raylib-subbuild\CMakeFiles\82b050879b3beb7fd74d6e9603ae0cb7\raylib-populate-complete.rule;<checkout>\build\_deps\raylib-subbuild\CMakeFiles\eb8513b8dcf44eed6b2dced21dbbb806\raylib-populate.rule;<checkout>\build\_deps\raylib-subbuild\CMakeLists.txt' exited with code -1. [<checkout>\build\_deps\raylib-subbuild\raylib-populate.vcxproj]
+
+CMake Error at C:/Program Files (x86)/Microsoft Visual Studio/2022/BuildTools/Common7/IDE/CommonExtensions/Microsoft/CMake/CMake/share/cmake-3.31/Modules/FetchContent.cmake:1918 (message):
+  Build step for raylib failed: 1
+Call Stack (most recent call first):
+  C:/Program Files (x86)/Microsoft Visual Studio/2022/BuildTools/Common7/IDE/CommonExtensions/Microsoft/CMake/CMake/share/cmake-3.31/Modules/FetchContent.cmake:1609 (__FetchContent_populateSubbuild)
+  C:/Program Files (x86)/Microsoft Visual Studio/2022/BuildTools/Common7/IDE/CommonExtensions/Microsoft/CMake/CMake/share/cmake-3.31/Modules/FetchContent.cmake:2145:EVAL:2 (__FetchContent_doPopulation)
+  C:/Program Files (x86)/Microsoft Visual Studio/2022/BuildTools/Common7/IDE/CommonExtensions/Microsoft/CMake/CMake/share/cmake-3.31/Modules/FetchContent.cmake:2145 (cmake_language)
+  C:/Program Files (x86)/Microsoft Visual Studio/2022/BuildTools/Common7/IDE/CommonExtensions/Microsoft/CMake/CMake/share/cmake-3.31/Modules/FetchContent.cmake:2384 (__FetchContent_Populate)
+  CMakeLists.txt:23 (FetchContent_MakeAvailable)
+
+
+-- Configuring incomplete, errors occurred!

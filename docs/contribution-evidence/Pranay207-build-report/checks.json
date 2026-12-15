@@ -1,0 +1,71 @@
+[
+  {
+    "step": "configure-documented",
+    "command": [
+      "C:\\Program Files (x86)\\Microsoft Visual Studio\\2022\\BuildTools\\Common7\\IDE\\CommonExtensions\\Microsoft\\CMake\\CMake\\bin\\cmake.exe",
+      "-B",
+      "build"
+    ],
+    "exit_code": 1,
+    "log": "<evidence>\\last-hand-build-report-configure-documented-dec15.log"
+  },
+  {
+    "step": "configure-prefetched",
+    "command": [
+      "C:\\Program Files (x86)\\Microsoft Visual Studio\\2022\\BuildTools\\Common7\\IDE\\CommonExtensions\\Microsoft\\CMake\\CMake\\bin\\cmake.exe",
+      "-B",
+      "build",
+      "-DFETCHCONTENT_SOURCE_DIR_RAYLIB=<verified-pinned-sources>\\raylib-c1ab645ca298a2801097931d1079b10ff7eb9df8",
+      "-DFETCHCONTENT_SOURCE_DIR_JSON=<verified-pinned-sources>\\json-9cca280a4d0ccf0c08f47a99aa71d1b0e52f8d03"
+    ],
+    "exit_code": 0,
+    "log": "<evidence>\\last-hand-build-report-configure-prefetched-dec15.log"
+  },
+  {
+    "step": "build",
+    "command": [
+      "C:\\Program Files (x86)\\Microsoft Visual Studio\\2022\\BuildTools\\Common7\\IDE\\CommonExtensions\\Microsoft\\CMake\\CMake\\bin\\cmake.exe",
+      "--build",
+      "build",
+      "--config",
+      "Release",
+      "--parallel",
+      "4"
+    ],
+    "exit_code": 0,
+    "log": "<evidence>\\last-hand-build-report-build-dec15.log"
+  },
+  {
+    "step": "validate",
+    "command": [
+      "<checkout>\\build\\Release\\the_last_hand.exe",
+      "--validate"
+    ],
+    "exit_code": 0,
+    "log": "<evidence>\\last-hand-build-report-validate-dec15.log"
+  },
+  {
+    "step": "ctest-documented",
+    "command": [
+      "C:\\Program Files (x86)\\Microsoft Visual Studio\\2022\\BuildTools\\Common7\\IDE\\CommonExtensions\\Microsoft\\CMake\\CMake\\bin\\ctest.exe",
+      "--test-dir",
+      "build",
+      "--output-on-failure"
+    ],
+    "exit_code": 8,
+    "log": "<evidence>\\last-hand-build-report-ctest-documented-dec15.log"
+  },
+  {
+    "step": "ctest-release",
+    "command": [
+      "C:\\Program Files (x86)\\Microsoft Visual Studio\\2022\\BuildTools\\Common7\\IDE\\CommonExtensions\\Microsoft\\CMake\\CMake\\bin\\ctest.exe",
+      "--test-dir",
+      "build",
+      "-C",
+      "Release",
+      "--output-on-failure"
+    ],
+    "exit_code": 0,
+    "log": "<evidence>\\last-hand-build-report-ctest-release-dec15.log"
+  }
+]

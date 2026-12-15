@@ -1,0 +1,9 @@
+{
+  "window_title": "The Last Hand",
+  "width": 643,
+  "height": 391,
+  "screenshot_file": "last-hand-build-report-map-dec15.jpg",
+  "screenshot_sha256": "28025ca1ac593cce63fa749805ebeb76c814e67cd8c8f56861347f3294dc8171",
+  "observed": "The game rendered a green map with a tan bent path, circular tower positions and a HUD showing level 1/3, wave 1/5, lives 12 and coins 0.",
+  "map_window_verified": true
+}

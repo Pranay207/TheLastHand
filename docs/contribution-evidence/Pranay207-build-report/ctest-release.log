@@ -1,0 +1,8 @@
+Internal ctest changing into directory: <checkout>/build
+Test project <checkout>/build
+    Start 1: data_valid
+1/1 Test #1: data_valid .......................   Passed    0.10 sec
+
+100% tests passed, 0 tests failed out of 1
+
+Total Test time (real) =   0.12 sec
