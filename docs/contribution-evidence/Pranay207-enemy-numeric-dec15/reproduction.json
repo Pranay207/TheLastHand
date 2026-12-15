@@ -1,0 +1,66 @@
+{
+  "head": "2315ff45b8428456f96d23ab79b01d79523fddb3",
+  "compiled_worktree_head": "2315ff45b8428456f96d23ab79b01d79523fddb3",
+  "native_inputs": {
+    "src": "9c02f9dcc958245e688ad16775d339b5298d8321",
+    "CMakeLists.txt": "59afb7c6c4f47e7706d193b15014f794215c46a5"
+  },
+  "reused_previous_binary": false,
+  "binary_sha256": "f038c749ea52b00818d01150b1920a98d42780774fdd755d0c595d0fb747a65a",
+  "fixture_file": "data/enemies/brute.json",
+  "original_enemy": {
+    "id": "brute",
+    "name": "Brute",
+    "author": "The Last Hand team",
+    "speed": 35,
+    "hp": 40,
+    "armor": 1,
+    "coins": 3,
+    "radius": 15,
+    "color": [
+      90,
+      40,
+      110
+    ]
+  },
+  "results": [
+    {
+      "case": "baseline",
+      "field": null,
+      "value": null,
+      "exit_code": 0,
+      "output": "OK: 3 levels, 1 runs, 8 enemies, 3 towers, 3 damage types, 12 wave cards, 4 level-end cards, 3 wave sets valid\n"
+    },
+    {
+      "case": "negative-fractional-coins",
+      "field": "coins",
+      "value": -0.5,
+      "exit_code": 0,
+      "output": "OK: 3 levels, 1 runs, 8 enemies, 3 towers, 3 damage types, 12 wave cards, 4 level-end cards, 3 wave sets valid\n"
+    },
+    {
+      "case": "negative-integer-coins",
+      "field": "coins",
+      "value": -1,
+      "exit_code": 1,
+      "output": "ERROR data/enemies/brute.json: coins must be 0-1000\nERROR data/waves/armored.json: wave 4, group 1 uses unknown enemy 'brute'\nERROR data/waves/armored.json: wave 5, group 2 uses unknown enemy 'brute'\nERROR data/waves/default.json: wave 4, group 1 uses unknown enemy 'brute'\nERROR data/waves/default.json: wave 5, group 1 uses unknown enemy 'brute'\nERROR data/waves/siege.json: wave 4, group 1 uses unknown enemy 'brute'\nERROR data/waves/siege.json: wave 5, group 3 uses unknown enemy 'brute'\nERROR data/levels/level01_meadow.json: unknown wave set 'default' (add data/waves/default.json or fix the name)\nERROR data/levels/level02_canyon.json: unknown wave set 'armored' (add data/waves/armored.json or fix the name)\nERROR data/levels/level03_ridge.json: unknown wave set 'siege' (add data/waves/siege.json or fix the name)\nERROR data/runs/default.json: unknown level 'meadow'\nERROR data/runs/default.json: unknown level 'canyon'\nERROR data/runs/default.json: unknown level 'ridge'\nERROR no valid level in data/levels\n"
+    },
+    {
+      "case": "over-limit-fractional-hp",
+      "field": "hp",
+      "value": 10000.5,
+      "exit_code": 0,
+      "output": "OK: 3 levels, 1 runs, 8 enemies, 3 towers, 3 damage types, 12 wave cards, 4 level-end cards, 3 wave sets valid\n"
+    },
+    {
+      "case": "over-limit-integer-hp",
+      "field": "hp",
+      "value": 10001,
+      "exit_code": 1,
+      "output": "ERROR data/enemies/brute.json: hp must be 1-10000\nERROR data/waves/armored.json: wave 4, group 1 uses unknown enemy 'brute'\nERROR data/waves/armored.json: wave 5, group 2 uses unknown enemy 'brute'\nERROR data/waves/default.json: wave 4, group 1 uses unknown enemy 'brute'\nERROR data/waves/default.json: wave 5, group 1 uses unknown enemy 'brute'\nERROR data/waves/siege.json: wave 4, group 1 uses unknown enemy 'brute'\nERROR data/waves/siege.json: wave 5, group 3 uses unknown enemy 'brute'\nERROR data/levels/level01_meadow.json: unknown wave set 'default' (add data/waves/default.json or fix the name)\nERROR data/levels/level02_canyon.json: unknown wave set 'armored' (add data/waves/armored.json or fix the name)\nERROR data/levels/level03_ridge.json: unknown wave set 'siege' (add data/waves/siege.json or fix the name)\nERROR data/runs/default.json: unknown level 'meadow'\nERROR data/runs/default.json: unknown level 'canyon'\nERROR data/runs/default.json: unknown level 'ridge'\nERROR no valid level in data/levels\n"
+    }
+  ],
+  "application_source_changed": false,
+  "implementation_started": false,
+  "ctest_passed": 2
+}

@@ -1,0 +1,10 @@
+Internal ctest changing into directory: <local-user>/.codex/worktrees/last-hand-validation-audit/TheLastHand/build
+Test project <local-user>/.codex/worktrees/last-hand-validation-audit/TheLastHand/build
+    Start 1: data_valid
+1/2 Test #1: data_valid .......................   Passed   53.16 sec
+    Start 2: enemy_test
+2/2 Test #2: enemy_test .......................   Passed    1.66 sec
+
+100% tests passed, 0 tests failed out of 2
+
+Total Test time (real) =  54.87 sec

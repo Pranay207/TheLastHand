@@ -1,0 +1,15 @@
+{
+  "id": "brute",
+  "name": "Brute",
+  "author": "The Last Hand team",
+  "speed": 35,
+  "hp": 10000.5,
+  "armor": 1,
+  "coins": 3,
+  "radius": 15,
+  "color": [
+    90,
+    40,
+    110
+  ]
+}

@@ -1,0 +1,14 @@
+ERROR data/enemies/brute.json: coins must be 0-1000
+ERROR data/waves/armored.json: wave 4, group 1 uses unknown enemy 'brute'
+ERROR data/waves/armored.json: wave 5, group 2 uses unknown enemy 'brute'
+ERROR data/waves/default.json: wave 4, group 1 uses unknown enemy 'brute'
+ERROR data/waves/default.json: wave 5, group 1 uses unknown enemy 'brute'
+ERROR data/waves/siege.json: wave 4, group 1 uses unknown enemy 'brute'
+ERROR data/waves/siege.json: wave 5, group 3 uses unknown enemy 'brute'
+ERROR data/levels/level01_meadow.json: unknown wave set 'default' (add data/waves/default.json or fix the name)
+ERROR data/levels/level02_canyon.json: unknown wave set 'armored' (add data/waves/armored.json or fix the name)
+ERROR data/levels/level03_ridge.json: unknown wave set 'siege' (add data/waves/siege.json or fix the name)
+ERROR data/runs/default.json: unknown level 'meadow'
+ERROR data/runs/default.json: unknown level 'canyon'
+ERROR data/runs/default.json: unknown level 'ridge'
+ERROR no valid level in data/levels
